@@ -61,3 +61,4 @@ For this Forstner shoot, I paired the burgundy bezel with a warm orange backgrou
 *Personal photography · Ongoing travel series*
 
 I’ve made stacked collages like this on several trips. I like having room to show both the watch I brought along and the place I photographed it. In this one, I opened with the mountains, moved in close for the watch, then pulled back to show the lake behind it. I finished with the boathouse and the people along the shore to give a sense of the scale of the landscape.
+
