@@ -18,17 +18,17 @@ On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven
 
 | San Francisco · May 2022 | Mono Cliffs Provincial Park, Ontario · Fall 2022 |
 |:---:|:---:|
-| [<img src="./images/heavens-door-SF.jpg" width="500" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">](./images/heavens-door-SF.jpg) | [<img src="./images/heavens-door-autumn.jpg" width="500" alt="Heaven’s Door bottle and glass on fallen leaves in warm autumn light">](./images/heavens-door-autumn.jpg) |
+| [<img src="./images/heavens-door-SF.jpg" width="460" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">](./images/heavens-door-SF.jpg) | [<img src="./images/heavens-door-autumn.jpg" width="460" alt="Heaven’s Door bottle and glass on fallen leaves in warm autumn light">](./images/heavens-door-autumn.jpg) |
 | *Personal work.* One photo from the California trip that led to the collaboration. | *Commissioned.* Strong oranges and yellows: fallen leaves picked up the amber colour of the whiskey. |
 | **Niagara Falls · Fall 2022** | **Centre Island, Toronto · Fall 2022** |
-| [<img src="./images/heavens-door-niagara.jpg" width="500" alt="Whiskey bottle and glass in front of the illuminated Horseshoe Falls at night">](./images/heavens-door-niagara.jpg) | [<img src="./images/heavens-door-toronto.jpg" width="500" alt="Whiskey bottle on the Toronto waterfront with the CN Tower and city lights behind it">](./images/heavens-door-toronto.jpg) |
+| [<img src="./images/heavens-door-niagara.jpg" width="460" alt="Whiskey bottle and glass in front of the illuminated Horseshoe Falls at night">](./images/heavens-door-niagara.jpg) | [<img src="./images/heavens-door-toronto.jpg" width="460" alt="Whiskey bottle on the Toronto waterfront with the CN Tower and city lights behind it">](./images/heavens-door-toronto.jpg) |
 | *Commissioned.* Canadian side of Horseshoe Falls. I used my phone to light the subject, while keeping the colours of the falls visible behind. | *Commissioned.* Framed the bottle against the waterfront so the CN Tower and the city lights would reflect across the water. |
 
 ## Watches and Accessories
 
-| <img width="333" alt="">Glashütte Original PanoMaticLunar | <img width="333" alt="">Tudor Black Bay Burgundy | <img width="333" alt="">Seiko SSK045 |
+| <img width="310" alt="">Glashütte Original PanoMaticLunar | <img width="310" alt="">Tudor Black Bay Burgundy | <img width="310" alt="">Seiko SSK045 |
 |:---:|:---:|:---:|
-| [<img src="./images/veblenist-panomaticlunar.jpg" width="333" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">](./images/veblenist-panomaticlunar.jpg) | [<img src="./images/forstner-black-bay-burgundy.jpg" width="333" alt="2017 Tudor Black Bay Burgundy on a Forstner J-style bracelet">](./images/forstner-black-bay-burgundy.jpg) | [<img src="./images/seiko-ssk045-blue.jpg" width="333" alt="Seiko SSK045 against a blue studio backdrop with a diagonal shadow">](./images/seiko-ssk045-blue.jpg) |
+| [<img src="./images/veblenist-panomaticlunar.jpg" width="310" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">](./images/veblenist-panomaticlunar.jpg) | [<img src="./images/forstner-black-bay-burgundy.jpg" width="310" alt="2017 Tudor Black Bay Burgundy on a Forstner J-style bracelet">](./images/forstner-black-bay-burgundy.jpg) | [<img src="./images/seiko-ssk045-blue.jpg" width="310" alt="Seiko SSK045 against a blue studio backdrop with a diagonal shadow">](./images/seiko-ssk045-blue.jpg) |
 | *Strap collaboration* | *Bracelet collaboration* | *Studio portrait* |
 | I photographed the PanoMaticLunar in monochrome to bring out the grain of the Veblenist strap and the polished finish of the case. | I paired the burgundy bezel with a warm orange background. The light across the Forstner bracelet picks out the individual rows of links. | I paired the blue dial with a cooler backdrop. The diagonal shadow breaks up the background while keeping the watch at the centre of the frame. |
 
@@ -38,7 +38,7 @@ A few details are easy to miss in a full watch portrait. These are three I wante
 
 | Grand Seiko SBGP017 | Glashütte Original PanoMaticLunar | Rolex GMT-Master |
 |:---:|:---:|:---:|
-| [<img src="./images/1558.jpg" width="333" alt="Pale blue Grand Seiko dial with raised silver markers and a blue seconds hand">](./images/1558.jpg) | [<img src="./images/1571.jpg" width="333" alt="Glashütte Original dial showing the patterned subdials, moonphase, and date window">](./images/1571.jpg) | [<img src="./images/1581.jpg" width="333" alt="Angled view of a Rolex GMT dial, numbered bezel, and steel bracelet">](./images/1581.jpg) |
+| [<img src="./images/1558.jpg" width="310" alt="Pale blue Grand Seiko dial with raised silver markers and a blue seconds hand">](./images/1558.jpg) | [<img src="./images/1571.jpg" width="310" alt="Glashütte Original dial showing the patterned subdials, moonphase, and date window">](./images/1571.jpg) | [<img src="./images/1581.jpg" width="310" alt="Angled view of a Rolex GMT dial, numbered bezel, and steel bracelet">](./images/1581.jpg) |
 | What drew me to this dial was its pale blue texture. The shadows beneath the raised markers give a sense of how far they sit above the surface. | I like how the light changes across this dial. The fine lines on the two subdials stand out against the grainier surface around the moonphase and date window. | I framed the watch diagonally to keep the dial, bezel, and bracelet in the shot. That angle shows how the light catches the different steel surfaces. |
 
 ## Travel Collages
