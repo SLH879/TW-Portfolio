@@ -4,23 +4,29 @@ I’m a freelance product photographer specializing in watches, straps, and acce
 
 Alongside client work, I photograph the watches I travel with. My travel collages pair close-up product shots with the landscapes and places I visited.
 
-[Heaven’s Door](#heavens-door-whiskey) · [Watches and Accessories](#watches-and-accessories) · [Watch Macros](#watch-macros) · [Travel Collages](#travel-collages) · [Equipment and Workflow](#equipment-and-workflow)
+<p align="center">
+  <a href="#heavens-door-whiskey">Heaven’s Door</a> ·
+  <a href="#watches-and-accessories">Watches and Accessories</a> ·
+  <a href="#watch-macros">Watch Macros</a> ·
+  <a href="#travel-collages">Travel Collages</a> ·
+  <a href="#equipment-and-workflow">Equipment and Workflow</a>
+</p>
 
 ## Heaven’s Door Whiskey
 
 On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven’s Door near Sacramento to photograph outdoors and share with a friend. I posted the photos, and they caught the attention of the brand’s social media manager. Later that year, Heaven’s Door hired me to photograph its whiskey “out in the wild.” The autumn, Niagara, and Toronto shots below were all part of that assignment.
 
-| San Francisco · May 2022 | Autumn · Fall 2022 |
+| San Francisco · May 2022 | Mono Cliffs Provincial Park, Ontario · Fall 2022 |
 |:---:|:---:|
 | [<img src="./images/heavens-door-SF.jpg" width="500" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">](./images/heavens-door-SF.jpg) | [<img src="./images/heavens-door-autumn.jpg" width="500" alt="Heaven’s Door bottle and glass on fallen leaves in warm autumn light">](./images/heavens-door-autumn.jpg) |
 | *Personal work.* One photo from the California trip that led to the collaboration. | *Commissioned.* Strong oranges and yellows: fallen leaves picked up the amber colour of the whiskey. |
-| **Niagara Falls · Fall 2022** | **Toronto · Fall 2022** |
+| **Niagara Falls · Fall 2022** | **Centre Island, Toronto · Fall 2022** |
 | [<img src="./images/heavens-door-niagara.jpg" width="500" alt="Whiskey bottle and glass in front of the illuminated Horseshoe Falls at night">](./images/heavens-door-niagara.jpg) | [<img src="./images/heavens-door-toronto.jpg" width="500" alt="Whiskey bottle on the Toronto waterfront with the CN Tower and city lights behind it">](./images/heavens-door-toronto.jpg) |
 | *Commissioned.* Canadian side of Horseshoe Falls. I used my phone to light the subject, while keeping the colours of the falls visible behind. | *Commissioned.* Framed the bottle against the waterfront so the CN Tower and the city lights would reflect across the water. |
 
 ## Watches and Accessories
 
-| Glashütte Original · Veblenist | Tudor Black Bay · Forstner | Seiko SSK045 |
+| <img width="333" alt="">Glashütte Original PanoMaticLunar | <img width="333" alt="">Tudor Black Bay Burgundy | <img width="333" alt="">Seiko SSK045 |
 |:---:|:---:|:---:|
 | [<img src="./images/veblenist-panomaticlunar.jpg" width="333" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">](./images/veblenist-panomaticlunar.jpg) | [<img src="./images/forstner-black-bay-burgundy.jpg" width="333" alt="2017 Tudor Black Bay Burgundy on a Forstner J-style bracelet">](./images/forstner-black-bay-burgundy.jpg) | [<img src="./images/seiko-ssk045-blue.jpg" width="333" alt="Seiko SSK045 against a blue studio backdrop with a diagonal shadow">](./images/seiko-ssk045-blue.jpg) |
 | *Strap collaboration* | *Bracelet collaboration* | *Studio portrait* |
