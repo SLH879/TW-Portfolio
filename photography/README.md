@@ -1,64 +1,60 @@
-# Selected Photography
+# Commercial Product Photography | Liang-Hu Shieh
 
-A selection of my product, lifestyle, and travel photography. I’ve included a bit of background on how each project came about and some of the choices I made while shooting and editing.
+I’m a freelance product photographer specializing in watches, straps, and accessories. Since 2021, I’ve worked with brands on paid campaigns and product-exchange collaborations, including outdoor whiskey photography for Heaven’s Door and studio work for Veblenist and Forstner.
+
+Alongside client work, I photograph the watches I travel with. My travel collages pair close-up product shots with the landscapes and places I visited.
+
+[Heaven’s Door](#heavens-door-whiskey) · [Watches and Accessories](#watches-and-accessories) · [Watch Macros](#watch-macros) · [Travel Collages](#travel-collages) · [Equipment and Workflow](#equipment-and-workflow)
 
 ## Heaven’s Door Whiskey
 
-### Outdoor campaign · September 2022
+On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven’s Door near Sacramento to photograph outdoors and share with a friend. I posted the photos, and they caught the attention of the brand’s social media manager. Later that year, Heaven’s Door hired me to photograph its whiskey “out in the wild.” The autumn, Niagara, and Toronto shots below were all part of that assignment.
 
-Heaven’s Door asked me to photograph its whiskey outdoors, with the idea of showing the bottle “out in the wild.” These three photos were part of the same paid assignment. One focused on the warmth of fall, while the other two took the bottle to Niagara Falls and the Toronto waterfront after dark.
-
-![Heaven’s Door bottle and glass on fallen leaves in warm autumn light](./images/heavens-door-autumn.jpg)
-
-*Autumn.* At the time, a lot of my outdoor work leaned into strong oranges, yellows, and reds, so this part of the brief felt especially close to my own style. I placed the bottle and glass among fallen leaves and used a shallow depth of field to keep the label in focus while letting the fall colours fill the background.
-
-![Heaven’s Door bottle and glass in front of the illuminated Horseshoe Falls at night](./images/heavens-door-niagara.jpg)
-
-*Niagara Falls.* I took this from the Canadian side of Horseshoe Falls after dark. I had limited room to position the bottle and glass, so I used my phone to light them from the front while keeping the colours of the illuminated falls visible behind them.
-
-![Heaven’s Door bottle by the water with the Toronto skyline and its reflections behind it](./images/heavens-door-toronto.jpg)
-
-*Toronto.* I wanted the skyline to be recognizable even with the focus on the bottle. The CN Tower gives the shot a sense of place, and the city lights reflecting across the water carry the colour through the frame.
-
-### How the collaboration began
-
-![Heaven’s Door bottle and glasses overlooking misty water near San Francisco](./images/heavens-door-SF.jpg)
-
-*Personal photography · San Francisco, May 2022*
-
-On a trip to San Francisco and Yosemite with friends, I bought a bottle of Heaven’s Door near Sacramento. I’d always enjoyed photographing watches and whiskey outdoors, and I figured I could get a few shots along the way and share the whiskey with a friend. The photos I posted from that trip caught the attention of Heaven’s Door’s social media manager and led to paid freelance work for the brand.
+| San Francisco · May 2022 | Autumn · Fall 2022 |
+|:---:|:---:|
+| [<img src="./images/heavens-door-SF.jpg" width="500" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">](./images/heavens-door-SF.jpg) | [<img src="./images/heavens-door-autumn.jpg" width="500" alt="Heaven’s Door bottle and glass on fallen leaves in warm autumn light">](./images/heavens-door-autumn.jpg) |
+| *Personal work.* One of the photos from the California trip that led to the collaboration. | *Commissioned.* Strong oranges and yellows were already a big part of my work. Here, the fallen leaves picked up the amber colour of the whiskey. |
+| **Niagara Falls · Fall 2022** | **Toronto · Fall 2022** |
+| [<img src="./images/heavens-door-niagara.jpg" width="500" alt="Whiskey bottle and glass in front of the illuminated Horseshoe Falls at night">](./images/heavens-door-niagara.jpg) | [<img src="./images/heavens-door-toronto.jpg" width="500" alt="Whiskey bottle on the Toronto waterfront with the CN Tower and city lights behind it">](./images/heavens-door-toronto.jpg) |
+| *Commissioned.* I had limited room to position the bottle on the Canadian side of Horseshoe Falls. I used my phone to light the bottle and glass while keeping the colours of the falls visible behind them. | *Commissioned.* I framed the bottle against the waterfront so the CN Tower would be recognizable and the city lights would reflect across the water. |
 
 ## Watches and Accessories
 
-| GO PanomaticLunar Veblenist | Tudor Black Bay Forstner | Seiko SSK045 |
+| Glashütte Original · Veblenist | Tudor Black Bay · Forstner | Seiko SSK045 |
 |:---:|:---:|:---:|
-| <img src="./images/veblenist-panomaticlunar.jpg" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap" width="280"> | <img src="./images/forstner-black-bay-burgundy.jpg" alt="Tudor Black Bay Burgundy on a Forstner J-style bracelet" width="280"> | <img src="./images/seiko-ssk045-blue.jpg" alt="Seiko SSK045 against a blue studio backdrop" width="280"> |
+| [<img src="./images/veblenist-panomaticlunar.jpg" width="300" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">](./images/veblenist-panomaticlunar.jpg) | [<img src="./images/forstner-black-bay-burgundy.jpg" width="300" alt="2017 Tudor Black Bay Burgundy on a Forstner J-style bracelet">](./images/forstner-black-bay-burgundy.jpg) | [<img src="./images/seiko-ssk045-blue.jpg" width="300" alt="Seiko SSK045 against a blue studio backdrop with a diagonal shadow">](./images/seiko-ssk045-blue.jpg) |
 | *Strap collaboration* | *Bracelet collaboration* | *Studio portrait* |
 | I photographed the PanoMaticLunar in monochrome to bring out the grain of the Veblenist strap and the polished finish of the case. | I paired the burgundy bezel with a warm orange background. The light across the Forstner bracelet picks out the individual rows of links. | I paired the blue dial with a cooler backdrop. The diagonal shadow breaks up the background while keeping the watch at the centre of the frame. |
 
-### Veblenist strap on a Glashutte Original PanoMaticLunar
+## Watch Macros
 
-![Glashütte Original PanoMaticLunar on a textured Veblenist leather strap, photographed in monochrome](./images/veblenist-panomaticlunar.jpg)
+A few details are easy to miss in a full watch portrait. These are three I wanted to show up close. Select an image to see the detail at full size.
 
-*Brand collaboration · Studio photography*
-
-I photographed the PanoMaticLunar straight on to show how the Veblenist strap paired with the watch. What I liked about the monochrome treatment was how clearly the two surfaces came through. The dial catches the light across a broad area, while the same light picks up the individual creases in the leather just below the case.
-
-### Forstner J-style bracelet on a 2017 Tudor Black Bay Burgundy
-
-![Tudor Black Bay Burgundy on a steel Forstner J-style bracelet against a warm orange background](./images/forstner-black-bay-burgundy.jpg)
-
-*Brand collaboration · Studio photography*
-
-For this Forstner shoot, I paired the burgundy bezel with a warm orange background. I kept the watch upright and included enough of the bracelet below the case to show the J-style pattern. The alternating highlights across the rows of steel links are my favourite detail in this shot.
+| Grand Seiko SBGP017 | Glashütte Original PanoMaticLunar | Rolex GMT-Master |
+|:---:|:---:|:---:|
+| [<img src="./images/1558.jpg" width="300" alt="Pale blue Grand Seiko dial with raised silver markers and a blue seconds hand">](./images/1558.jpg) | [<img src="./images/1571.jpg" width="300" alt="Glashütte Original dial showing the patterned subdials, moonphase, and date window">](./images/1571.jpg) | [<img src="./images/1581.jpg" width="300" alt="Angled view of a Rolex GMT dial, numbered bezel, and steel bracelet">](./images/1581.jpg) |
+| What drew me to this dial was its pale blue texture. The shadows beneath the raised markers give a sense of how far they sit above the surface. | I like how the light changes across this dial. The fine lines on the two subdials stand out against the grainier surface around the moonphase and date window. | I framed the watch diagonally to keep the dial, bezel, and bracelet in the shot. That angle shows how the light catches the different steel surfaces. |
 
 ## Travel Collages
 
 ### Banff · September 2025
 
-![Four-panel Banff collage showing mountains, a watch overlooking the lake, a wide lake view, and a boathouse along the shore](./images/banff-travel-collage.jpg)
+[<img src="./images/banff-travel-collage.jpg" width="500" alt="Four-panel Banff collage showing mountains, a watch overlooking the lake, a wide lake view, and a shoreline boathouse">](./images/banff-travel-collage.jpg)
 
 *Personal photography · Ongoing travel series*
 
-I’ve made stacked collages like this on several trips. I like having room to show both the watch I brought along and the place I photographed it. In this one, I opened with the mountains, moved in close for the watch, then pulled back to show the lake behind it. I finished with the boathouse and the people along the shore to give a sense of the scale of the landscape.
+I’ve made stacked collages like this on several trips. I like having room to show both the watch I brought along and the place I photographed it. In Banff, I opened with the mountains, moved in close for the watch, then pulled back to show the lake behind it. The people by the boathouse in the last panel give a sense of the scale of the landscape.
 
+## Equipment and Workflow
+
+**Current kit**
+
+- Sony a7 IV
+- Sony FE 90mm F2.8 Macro G OSS
+- Sony FE 50mm F2.5 G
+- Sony FE 70–200mm F4 Macro G OSS II
+- Sigma 24–70mm F2.8
+
+**Editing**
+
+I use Lightroom and Adobe Camera Raw for raw processing and Photoshop for retouching. For watch macros, I combine frames taken at different focus distances in Helicon Focus. If an edge on the case or bracelet doesn’t blend cleanly, I use the corresponding source frame to touch it up in Photoshop.
