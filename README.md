@@ -33,7 +33,8 @@ This portfolio draws on 8+ years of independent research, writing, editing, and 
 
 Since 2021, I have produced product and lifestyle photography through paid and product-exchange collaborations with 25+ brands, including repeat engagements. My work spans watches, accessories, and lifestyle products, from macro details to environmental compositions.
 
-[View my photography portfolio](https://www.instagram.com/slh879/)
+[View selected photography](./photography/README.md)  
+[See more photography on Instagram](https://www.instagram.com/slh879/)
 
 ---
 
