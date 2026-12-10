@@ -26,11 +26,50 @@ On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven
 
 ## Watches and Accessories
 
-| <img width="310" alt="">Glashütte Original PanoMaticLunar | <img width="310" alt="">Tudor Black Bay Burgundy | <img width="310" alt="">Seiko SSK045 |
-|:---:|:---:|:---:|
-| [<img src="./images/veblenist-panomaticlunar.jpg" width="310" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">](./images/veblenist-panomaticlunar.jpg) | [<img src="./images/forstner-black-bay-burgundy.jpg" width="310" alt="2017 Tudor Black Bay Burgundy on a Forstner J-style bracelet">](./images/forstner-black-bay-burgundy.jpg) | [<img src="./images/seiko-ssk045-blue.jpg" width="310" alt="Seiko SSK045 against a blue studio backdrop with a diagonal shadow">](./images/seiko-ssk045-blue.jpg) |
-| *Strap collaboration* | *Bracelet collaboration* | *Studio portrait* |
-| I photographed the PanoMaticLunar in monochrome to bring out the grain of the Veblenist strap and the polished finish of the case. | I paired the burgundy bezel with a warm orange background. The light across the Forstner bracelet picks out the individual rows of links. | I paired the blue dial with a cooler backdrop. The diagonal shadow breaks up the background while keeping the watch at the centre of the frame. |
+<table>
+  <thead>
+    <tr>
+      <th width="33%" align="center">Glashütte Original PanoMaticLunar</th>
+      <th width="33%" align="center">Tudor Black Bay Burgundy</th>
+      <th width="33%" align="center">Seiko SSK045</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="./images/veblenist-panomaticlunar.jpg">
+          <img src="./images/veblenist-panomaticlunar.jpg" width="100%" alt="Glashütte Original PanoMaticLunar on a textured Veblenist strap">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/forstner-black-bay-burgundy.jpg">
+          <img src="./images/forstner-black-bay-burgundy.jpg" width="100%" alt="Tudor Black Bay Burgundy on a Forstner J-style bracelet">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/seiko-ssk045-blue.jpg">
+          <img src="./images/seiko-ssk045-blue.jpg" width="100%" alt="Seiko SSK045 against a blue studio backdrop">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><em>Strap collaboration</em></td>
+      <td align="center"><em>Bracelet collaboration</em></td>
+      <td align="center"><em>Studio portrait</em></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        I photographed the PanoMaticLunar in monochrome to bring out the grain of the strap and the polished finish of the case.
+      </td>
+      <td align="center" valign="top">
+        I paired the burgundy bezel with a warm orange background. The light across the bracelet picks out the individual rows of links.
+      </td>
+      <td align="center" valign="top">
+        I paired the blue dial with a cooler backdrop. The diagonal shadow breaks up the background while keeping the watch at the centre of the frame.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Watch Macros
 
