@@ -29,11 +29,12 @@ This portfolio draws on 8+ years of independent research, writing, editing, and 
 
 ---
 
-## Photography & Visual Content
+## Commercial Product Photography
 
-Since 2021, I have produced product and lifestyle photography through paid and product-exchange collaborations with 25+ brands, including repeat engagements. My work spans watches, accessories, and lifestyle products, from macro details to environmental compositions.
+Alongside my technical and research writing, I work as a freelance commercial product photographer. My photography portfolio includes commissioned work across 25+ brands, including Heaven’s Door Whiskey, watch and accessory collaborations, and a personal travel series.
 
-[View my photography portfolio](https://www.instagram.com/slh879/)
+[View my photography portfolio](./photography/README.md)  
+[See more photography on Instagram](https://www.instagram.com/slh879/)
 
 ---
 
@@ -109,7 +110,7 @@ technical-writing-portfolio/
 
 ## Professional Background
 
-* **HB.Sc.** | University of Toronto
+* **Honours B.Sc.** | University of Toronto
 * **Financial Planning & Compliance Graduate Certificates** | Seneca Polytechnic
 * **Information Sciences and Systems AA** | Montgomery College
 
