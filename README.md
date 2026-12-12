@@ -109,8 +109,10 @@ technical-writing-portfolio/
 
 ## Professional Background
 
-* **B.Sc.** | University of Toronto
+* **HB.Sc.** | University of Toronto
 * **Financial Planning & Compliance Graduate Certificates** | Seneca Polytechnic
+* **Information Sciences and Systems AA** | Montgomery College
+
 * **Experience:** 8+ years producing high-volume structured written deliverables across research, instructional, and analytical formats
 * **Eligibility:** Dual Canadian-U.S. Citizen
 * **Location:** Toronto, ON / Rockville, MD
