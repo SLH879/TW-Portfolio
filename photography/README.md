@@ -16,13 +16,68 @@ Alongside client work, I photograph the watches I travel with. My travel collage
 
 On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven’s Door near Sacramento to photograph outdoors and share with a friend. I posted the photos, and they caught the attention of the brand’s social media manager. Later that year, Heaven’s Door hired me to photograph its whiskey “out in the wild.” The autumn, Niagara, and Toronto shots below were all part of that assignment.
 
-| San Francisco · May 2022 | Mono Cliffs Provincial Park, Ontario · Fall 2022 |
-|:---:|:---:|
-| [<img src="./images/heavens-door-SF.jpg" width="460" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">](./images/heavens-door-SF.jpg) | [<img src="./images/heavens-door-autumn.jpg" width="460" alt="Heaven’s Door bottle and glass on fallen leaves in warm autumn light">](./images/heavens-door-autumn.jpg) |
-| *Personal work.* One photo from the California trip that led to the collaboration. | *Commissioned.* Strong oranges and yellows: fallen leaves picked up the amber colour of the whiskey. |
-| **Niagara Falls · Fall 2022** | **Centre Island, Toronto · Fall 2022** |
-| [<img src="./images/heavens-door-niagara.jpg" width="460" alt="Whiskey bottle and glass in front of the illuminated Horseshoe Falls at night">](./images/heavens-door-niagara.jpg) | [<img src="./images/heavens-door-toronto.jpg" width="460" alt="Whiskey bottle on the Toronto waterfront with the CN Tower and city lights behind it">](./images/heavens-door-toronto.jpg) |
-| *Commissioned.* Canadian side of Horseshoe Falls. I used my phone to light the subject, while keeping the colours of the falls visible behind. | *Commissioned.* Framed the bottle against the waterfront so the CN Tower and the city lights would reflect across the water. |
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="center">San Francisco · May 2022</th>
+      <th width="50%" align="center">Mono Cliffs Provincial Park · September 2022</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="./images/heavens-door-SF.jpg">
+          <img src="./images/heavens-door-SF.jpg" width="100%" alt="Heaven’s Door bottle and glasses overlooking misty water near San Francisco">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/heavens-door-autumn.jpg">
+          <img src="./images/heavens-door-autumn.jpg" width="100%" alt="Heaven’s Door bottle and glass among fallen leaves at Mono Cliffs Provincial Park">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><em>Personal photography</em></td>
+      <td align="center"><em>Commissioned photography</em></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        One of the photos from the California trip that led to the collaboration.
+      </td>
+      <td align="center" valign="top">
+        Strong oranges and yellows were already a big part of my work. Here, the fallen leaves picked up the amber colour of the whiskey.
+      </td>
+    </tr>
+    <tr>
+      <th width="50%" align="center">Niagara Falls · September 2022</th>
+      <th width="50%" align="center">Centre Island, Toronto · September 2022</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="./images/heavens-door-niagara.jpg">
+          <img src="./images/heavens-door-niagara.jpg" width="100%" alt="Heaven’s Door bottle and glass against the illuminated Horseshoe Falls">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/heavens-door-toronto.jpg">
+          <img src="./images/heavens-door-toronto.jpg" width="100%" alt="Heaven’s Door bottle overlooking the Toronto skyline from Centre Island">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><em>Commissioned photography</em></td>
+      <td align="center"><em>Commissioned photography</em></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        I had limited room to position the bottle on the Canadian side of Horseshoe Falls. I used my phone to light the bottle and glass while keeping the colours of the falls visible behind them.
+      </td>
+      <td align="center" valign="top">
+        I photographed the bottle from Centre Island, with the CN Tower visible across the water and the city lights reflected behind it.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Watches and Accessories
 
@@ -75,10 +130,46 @@ On a trip to San Francisco and Yosemite in May 2022, I bought a bottle of Heaven
 
 A few details are easy to miss in a full watch portrait. These are three I wanted to show up close. Select an image to see the detail at full size.
 
-| Grand Seiko SBGP017 | Glashütte Original PanoMaticLunar | Rolex GMT-Master |
-|:---:|:---:|:---:|
-| [<img src="./images/1558.jpg" width="310" alt="Pale blue Grand Seiko dial with raised silver markers and a blue seconds hand">](./images/1558.jpg) | [<img src="./images/1571.jpg" width="310" alt="Glashütte Original dial showing the patterned subdials, moonphase, and date window">](./images/1571.jpg) | [<img src="./images/1581.jpg" width="310" alt="Angled view of a Rolex GMT dial, numbered bezel, and steel bracelet">](./images/1581.jpg) |
-| What drew me to this dial was its pale blue texture. The shadows beneath the raised markers give a sense of how far they sit above the surface. | I like how the light changes across this dial. The fine lines on the two subdials stand out against the grainier surface around the moonphase and date window. | I framed the watch diagonally to keep the dial, bezel, and bracelet in the shot. That angle shows how the light catches the different steel surfaces. |
+<table>
+  <thead>
+    <tr>
+      <th width="33%" align="center">Grand Seiko SBGP017</th>
+      <th width="33%" align="center">Glashütte Original PanoMaticLunar</th>
+      <th width="33%" align="center">Rolex GMT-Master</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="./images/1558.jpg">
+          <img src="./images/1558.jpg" width="100%" alt="Grand Seiko with a pale blue textured dial and raised hour markers">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/1571.jpg">
+          <img src="./images/1571.jpg" width="100%" alt="Glashütte Original PanoMaticLunar showing the patterned subdials, moonphase, and date window">
+        </a>
+      </td>
+      <td align="center">
+        <a href="./images/1581.jpg">
+          <img src="./images/1581.jpg" width="100%" alt="Rolex GMT-Master showing the dial, bezel, and bracelet at an angle">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="top">
+        What drew me to this dial was its pale blue texture. The shadows beneath the raised markers give a sense of how far they sit above the surface.
+      </td>
+      <td align="center" valign="top">
+        I like how the light changes across this dial. The fine lines on the two subdials stand out against the grainier surface around the moonphase and date window.
+      </td>
+      <td align="center" valign="top">
+        I framed the watch diagonally to keep the dial, bezel, and bracelet in the shot. That angle shows how the light catches the different steel surfaces.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## Travel Collages
 
