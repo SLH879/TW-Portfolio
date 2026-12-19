@@ -4,6 +4,8 @@ This repository contains selected writing samples in research processes, standar
 
 This portfolio draws on 8+ years of independent research, writing, editing, and client-facing document support involving more than 2,500 structured client deliverables.
 
+I am expanding my technical background through the Master of Science in Information Systems & AI program at the University of Maryland's Robert H. Smith School of Business (2027–2028, expected), with particular interests in business systems analysis, cloud computing, information management, and AI-assisted workflows.
+
 ---
 
 ## Featured Samples
@@ -23,7 +25,10 @@ This portfolio draws on 8+ years of independent research, writing, editing, and 
 **Technical Procedure Sample**
 * **Highlights:** Structured procedural writing, troubleshooting workflows, completion criteria, process mapping, and end-user support documentation.
 
-### 5. [Watch Handling SOP](./docs/sops/sop-watch-handling.md)
+### 5. [Collaborative Document Management with AWS](./docs/aws-document-management/README.md)
+* **Explores:** What happens when someone can open a document and type a correction but can’t save it? I used AWS CodeCommit and IAM to test editing permissions and trace changes to a sample banking guide.
+
+### 6. [Watch Handling SOP](./docs/sops/sop-watch-handling.md)
 * **Demonstrates:** Structured step-by-step guide in watch operations, with an emphasis on the Seiko 4R36 movement.
 
 
@@ -108,13 +113,15 @@ technical-writing-portfolio/
 * Jira & Confluence
 ---
 
-## Professional Background
+## Education & Technical Development
 
-* **Honours B.Sc.** | University of Toronto
-* **Financial Planning & Compliance Graduate Certificates** | Seneca Polytechnic
-* **Information Sciences and Systems AA** | Montgomery College
+* **MS in Information Systems & AI** | University of Maryland — Robert H. Smith School of Business | Jan 2027 – Dec 2028 (Expected)
+* **Honours B.Sc.** | University of Toronto | Sept 2010 - June 2015 
+* **Financial Planning + Financial Compliance Graduate Certificates** | Seneca Polytechnic | Jan 2025 - Dec 2025
+* **Information Sciences and Systems AA** | Montgomery College | Aug 2026 - Dec 2026
 
 * **Experience:** 8+ years producing high-volume structured written deliverables across research, instructional, and analytical formats
+
 * **Eligibility:** Dual Canadian-U.S. Citizen
 * **Location:** Toronto, ON / Rockville, MD
 ---

@@ -16,6 +16,19 @@ The portfolio uses semantic versioning for major structural revisions:
 - Complete documentation revision publication workflow SOP
 - Complete qualitative data collection and analysis guide
 
+## [1.4.0] - 2026-12-18
+
+### Added
+
+- AWS document management repository
+- Commercial photography repository
+
+
+### Changed
+
+- Updated readme.md - new school entry
+- Updated changelog.md
+
 
 ## [1.3.0] - 2026-08-27
 
