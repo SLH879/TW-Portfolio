@@ -17,6 +17,7 @@ Additional operations for inventory management, transactions, and service record
 - [OpenAPI Specification](./openapi.yaml)
 - [Retrieve a Watch](./get-watch.md)
 - [Watch Inventory Dataset](./watch-inventory.json)
+- [Changelog](./CHANGELOG.md)
 
 ## Tools and Technologies
 

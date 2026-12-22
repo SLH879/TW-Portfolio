@@ -43,52 +43,71 @@ Alongside my technical and research writing, I work as a freelance commercial pr
 
 ---
 
-## Repository Structure
+### Repository Structure
 
-This repository is organized by documentation type to support maintainability, discoverability, and version control.
+This repository is organized by documentation type and project to support maintainability, discoverability, and version control.
 
 ```text
-technical-writing-portfolio/
+TW-Portfolio/
 ├── README.md
 ├── CHANGELOG.md
+├── .gitignore
 ├── docs/
+│   ├── accessibility-remediation/
+│   │   ├── README.md
+│   │   └── remediated/
+│   │       └── onboarding-accessibility-review/
+│   │           └── README.md
+│   ├── api/
+│   │   └── watch-inventory/
+│   │       ├── README.md
+│   │       ├── CHANGELOG.md
+│   │       ├── get-watch.md
+│   │       ├── openapi.yaml
+│   │       └── watch-inventory.json
+│   ├── aws-document-management/
+│   │   ├── README.md
+│   │   ├── sop.md
+│   │   ├── user-guide.md
+│   │   ├── validation.md
+│   │   └── images/
 │   ├── communication/
-│   │   ├── service-maintenance-notice.md
-│   │   └── member-security-notification.md
+│   │   ├── member-security-notification.md
+│   │   └── service-maintenance-notice.md
+│   ├── diagrams/
+│   │   ├── confluence-document-page.png
+│   │   ├── confluence-page-tree.png
+│   │   ├── confluence-version-history.png
+│   │   ├── documentation-lifecycle.png
+│   │   ├── jira-documentation-ticket.png
+│   │   ├── onboarding-workflow.png
+│   │   └── password-reset.png
 │   ├── governance/
-│   │   ├── risk-governance-brief.md
-│   │   └── aml-transaction-escalation-report.md
-│   ├── research/
-│   │   └── research-literature-review.md
-│   │   └── research-participatory.md
-│   │   └── research-survey-administration-guide.md
-│   ├── process/
-│   │   └── confluence-documentation-workflow.md
-│   │   └── doc-qa-checklist.md
-│   │   └── style-guide.md
-│   ├── sops/
-│   │   ├── sop-onboarding-guide.md
-│   │   ├── sop-account-activation.md
-│   │   ├── sop-documentation-revision-publication-workflow.md
-│   │   └── sop-password-reset.md
-│   │   └── sop-watch-handling.md
-│   │   └── sop-watch-handling.xml
-│   │   └── sop-seiko-4r36.dita
-│   └── knowledgebase/
+│   │   ├── aml-transaction-escalation-report.md
+│   │   ├── corporate-governance-odebrecht.md
+│   │   └── risk-governance-brief.md
+│   ├── knowledgebase/
 │   │   └── kb-instant-pot-duo-3qt-white-rice.md
-│   └── diagrams/
-│       ├── documentation-lifecycle.png
-│       ├── onboarding-workflow.png
-│       └── password-reset.png
-│       └── jira-documentation-ticket.png
-│       └── confluence-page-tree.png
-│       └── confluence-version-history.png
-│       └── confluence-document-page.png
-│   └── accessibility-remediation/
-|       └── original/
-|       └── remediated/
-|           └── onboarding-accessibility-review.md
-|           └── README.md
+│   ├── process/
+│   │   ├── confluence-documentation-workflow.md
+│   │   ├── doc-qa-checklist.md
+│   │   └── style-guide.md
+│   ├── research/
+│   │   ├── research-literature-review.md
+│   │   ├── research-lululemon-business-strategy.md
+│   │   ├── research-participatory.md
+│   │   └── research-survey-administration-guide.md
+│   └── sops/
+│       ├── sop-account-activation.md
+│       ├── sop-documentation-revision-publication-workflow.md
+│       ├── sop-onboarding-guide.md
+│       ├── sop-password-reset.md
+│       ├── sop-seiko-4r36.dita
+│       ├── sop-watch-handling.md
+│       └── sop-watch-handling.xml
+└── photography/
+    ├── README.md
+    └── images/
 ```
 ---
 
@@ -118,7 +137,7 @@ technical-writing-portfolio/
 * **MS in Information Systems & AI** | University of Maryland — Robert H. Smith School of Business | Jan 2027 – Dec 2028 (Expected)
 * **Honours B.Sc.** | University of Toronto | Sept 2010 - June 2015 
 * **Financial Planning + Financial Compliance Graduate Certificates** | Seneca Polytechnic | Jan 2025 - Dec 2025
-* **Information Sciences and Systems AA** | Montgomery College | Aug 2026 - Dec 2026
+* **Information Sciences and Systems Coursework (C++ Programming and AWS Cloud Foundations)** | Montgomery College | Fall 2026
 
 * **Experience:** 8+ years producing high-volume structured written deliverables across research, instructional, and analytical formats
 

@@ -25,7 +25,8 @@ Access modification	Handle changes in responsibilities
 Access revocation	Remove unnecessary permissions
 Periodic review	Review existing access assignments
 Revision history	Record procedural changes
-You could establish a proposed permission matrix as well.
+
+
 Action	Viewer	Contributor	Administrator
 Read documents	✓	✓	✓
 View commit history	✓	✓	✓
